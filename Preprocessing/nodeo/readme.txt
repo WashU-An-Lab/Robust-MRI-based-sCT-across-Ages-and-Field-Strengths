@@ -1,0 +1,1 @@
+Run_registration_1.py is the main function. 

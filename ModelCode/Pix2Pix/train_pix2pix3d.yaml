@@ -1,0 +1,39 @@
+data:
+  train_dir: "/path/to/training_data"  # Input your own path for training data directory
+  mr_suffix: "_r1.nii.gz"
+  ct_suffix: "_ct.nii.gz"
+  mask_suffix: "_mk.nii.gz"
+
+  # MR is already normalized, so training.py does not normalize MR
+
+  patch_size: [96, 96, 96]
+  ct_background: -1.38878
+  
+
+model:
+  in_channels: 1
+  out_channels: 1
+  channels: [32, 64, 128, 256]
+  strides: [2, 2, 2]
+  num_res_units: 2
+  disc_base_channels: 32
+  disc_n_layers: 3
+
+training:
+  seed: 2026
+  device: "cuda:3"
+
+  batch_size: 17
+  num_workers: 4
+  total_iterations: 200000
+
+  lr: 0.0002
+  beta1: 0.5
+  beta2: 0.999
+
+  lambda_l1: 100.0
+  use_masked_l1: false
+
+  save_every_iterations: 1000
+  save_dir: "./checkpoints_pix2pix3d"
+  log_dir: "./logs_pix2pix3d"
