@@ -1,4 +1,5 @@
-# BlackBone MRI-to-CT Synthesis
+# Official code for Robust MRI-Based High-Resolution Synthetic CT Across Ages and Field Strengths Using Coordinate Convolution and Out-of-Distribution-Aware Transfer Learning
+#  https://doi.org/10.1002/mrm.70701Digital Object Identifier (DOI)
 
 Code for preprocessing, model training/inference, and post-processing/evaluation for 3D BlackBone MRI-to-pseudo-CT (pCT/sCT) synthesis.
 
